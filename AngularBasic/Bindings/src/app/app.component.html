@@ -1,0 +1,16 @@
+<h1>This is Interpolation Binding</h1>
+<p>{{username}}<p>
+<hr>
+
+<h1>This is property Binding </h1>
+<img src={{imageUrl}} alt="angular logo">
+<hr>
+
+<h1>This is Event Binding </h1>
+<button (click)="hello()">clickMe</button>
+<hr>
+
+<h1>This is two way binding</h1>
+<input [(ngModel)]="username" placeholder="Enter your name">
+<p> {{ username }}</p>
+<button (click)="resetName()">Reset Name</button>

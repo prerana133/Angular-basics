@@ -1,0 +1,12 @@
+<h1>
+  <input [(ngModel)]="newname" placeholder="enter name">
+  <input [(ngModel)]="newroll" placeholder="enter roll_number">
+  <button (click)="addstudents()">ADD</button>
+  <ul>
+  <li *ngFor="let i of studentdetails">
+  name:{{i.name}} <br>
+  rollnumber:{{i.roll_number}}
+  </li>
+
+  </ul>
+</h1>

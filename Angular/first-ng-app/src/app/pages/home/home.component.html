@@ -1,0 +1,13 @@
+<h1>Ts component to HTML </h1>
+
+<p>{{withoutSignal}}</p>
+<p>{{withSignal()}}</p>
+
+<hr>
+
+<h1>HTML to Ts component</h1>
+<input type="text" (keyup)="messsageTyped()"> 
+
+
+<h3>What key pressed</h3>
+<input type="text" (keyup)="whatKeyPressed($event)">

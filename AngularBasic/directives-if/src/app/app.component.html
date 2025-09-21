@@ -1,0 +1,16 @@
+<h1>if Directives </h1>
+
+<button (click)="togglemessage()">
+  {{showmesage ?'hide':'show'}}message
+</button>
+
+
+<h1 *ngIf="showmesage">
+  welcome to Angular
+</h1>
+
+<button (click)="displayparagraph()">
+  {{ paragraph ?'hide':'show'}}paragraph
+</button>
+<input [(ngModel)]="request" placeholder="Enter the request">
+
